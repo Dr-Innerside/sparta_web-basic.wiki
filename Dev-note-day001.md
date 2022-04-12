@@ -7,6 +7,7 @@ Edit date :
 - Github repo 생성
 - Repo clone to local
 - Sourcetree 관리 시작
+- VS CODE 에서 코딩 시작
 
 ## 새롭게 알게된 사실
 ### 마크다운
